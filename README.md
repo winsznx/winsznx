@@ -1,6 +1,6 @@
 # Tim
 
-Systems engineer in Lagos. Electrical and Electronics Engineering at FUTA, expected 2027. I build privacy, payments, agent and edge-AI systems, end to end, and ship them to mainnet.
+I build privacy, payments, agent and edge-AI systems, end to end, and ship them to mainnet.
 
 20 hackathon prizes and placements in the last year, including 4 first places, 4 second places and 2 third places.
 
