@@ -2,7 +2,7 @@
 
 I build privacy, payments, agent and edge-AI systems, end to end, and ship them to mainnet.
 
-22 hackathon prizes and placements in the last year, including 4 first places, 4 second places and 3 third places.
+23 hackathon prizes and placements since November 2025, including 4 first places, 4 second places and 4 third places.
 
 ## Start here
 
